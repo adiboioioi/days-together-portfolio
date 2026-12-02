@@ -2,6 +2,8 @@
 
 Days Together is a native Android journal for saving memories by date. It combines a photo timeline with local storage, English and Simplified Chinese UI, and passphrase-protected backups.
 
+**Source availability.** I keep the full Android source private to reduce the risk of unauthorized republication of the Google Play release. This portfolio includes selected Java excerpts for technical review.
+
 <p>
   <img src="screenshots/home.png" alt="Home screen with the journal cover and day counter" width="275">
   <img src="screenshots/timeline.png" alt="Timeline showing fictional journal entries and sample photos" width="275">
