@@ -1,6 +1,6 @@
 # Engineering notes
 
-These excerpts are from the Days Together Android journal. The screenshots and recording show a build seeded with fictional data.
+These excerpts include code from the initial Days Together portfolio demo. The screenshots and recording use fictional data. The [release history](README.md#release-history) covers the closed-test build.
 
 ## Persist a journal snapshot
 
@@ -22,9 +22,9 @@ void commit(Snapshot snapshot) throws IOException, JSONException {
 }
 ```
 
-## Open Android’s photo picker
+## Open Android’s photo picker in the initial demo
 
-The app requests access to the photos the user selects. A cover uses single selection, and journal entries allow multiple photos. When the system photo picker is unavailable, the app falls back to the document picker.
+In the initial demo, users selected one cover photo or multiple photos for a journal entry. The app fell back to the document picker when the Android photo picker was unavailable.
 
 ```java
 Intent photos = new Intent(MediaStore.ACTION_PICK_IMAGES).setType("image/*");
@@ -32,6 +32,8 @@ if (request == PICK_PHOTOS) {
     photos.putExtra(MediaStore.EXTRA_PICK_IMAGES_MAX, MediaStore.getPickImagesMaxLimit());
 }
 ```
+
+The closed-test build supports multiple Home photos. The **Taken this day** feature queries Android’s media library for the current journal date within the access the user grants. The app creates a private copy only after the user adds a photo to the journal or chooses it for Home.
 
 ## Derive a backup key
 
