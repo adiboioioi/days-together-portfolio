@@ -40,26 +40,17 @@ Screenshots show the current Android interface using fictional entries, dates, a
 
 ## Release history
 
-### Current build · 0.1.2 (version code 6)
+The timeline starts with the earliest build I could verify. The November dates come from saved Android builds and project notes. Public commits mark the portfolio milestones from December onward.
 
-- **Journal screens.** Updated typography, spacing, and controls across Home, Calendar, Timeline, Milestones, and Settings.
-- **Navigation.** The bottom-tab highlight tracks the drag and settles with a spring. Tab changes can be interrupted, and the app respects the Android animation setting.
-- **Long lists.** Timeline and Milestones show a Back to top button after scrolling. It jumps straight to the top when Android animations are off.
-- **Photo selection.** Add, remove, and pin Home photos. Toggle photos in a memory with clearer TalkBack labels and selection states.
-
-### Initial portfolio demo
-
-The initial demo had a day counter with one Home cover, a calendar and photo timeline, date-based notes and photos, English and Simplified Chinese, and passphrase-protected backup and restore.
-
-### Google Play closed-test build · 0.1.1 (version code 4)
-
-- **Home photos.** Choose multiple photos for the background. On a fresh launch, the app picks a different photo from the last launch when two or more are available. Journal backups include the whole Home photo selection.
-- **Calendar and Timeline.** Swipe between calendar months while the legend stays in place. Tabs slide horizontally, and additional Timeline cards fade in as they enter view while scrolling.
-- **Bottom navigation.** Tap a tab or drag the highlight across the bar. Nearby icons lift and grow slightly as the highlight moves. Android’s edge-back gesture returns within the app, and a second Back on Home closes it.
-- **Photo suggestions.** After optional gallery access, **Taken this day** shows matching thumbnails. Tap a photo to add it to the current memory. On supported Android versions, users can grant access to selected photos.
-- **Privacy.** Photo matching and previews run on the device. The [privacy policy](https://sites.google.com/view/days-together-privacy/home) is available in Settings and explains gallery access and how to revoke it.
-
-Version 4 was prepared for Google Play closed testing. A separate usability APK uses fictional data for first-tap feedback on the main flows.
+| Date | Build or milestone | What changed |
+| --- | --- | --- |
+| 9 Nov 2026 | Private Android prototype, 1.4 | The earliest APK I could verify has a day counter and Home photo, a swipeable calendar with hearts on saved days, and journal entries with notes and photos. The editor could suggest photos taken on the selected date. |
+| 24 Nov 2026 | Private Android prototype, 1.18 | A later saved APK documents another round of personal builds before Days Together split into its own demo. |
+| 2 Dec 2026 | Standalone Days Together demo | Created a separate Android demo with fictional memories and sample photos. It had a day counter, calendar, photo timeline, English and Simplified Chinese UI, and passphrase-protected backup and restore. Published the [first portfolio walkthrough](https://github.com/adiboioioi/days-together-portfolio/commit/e84d30b). |
+| 10 Dec 2026 | Early Google Play bundle, version code 3 | Built and signed the earliest Google Play bundle preserved in my archive. |
+| 10 Dec 2026 | Google Play closed test, 0.1.1 (version code 4) | Added rotating Home photos, steadier month swipes, draggable tab navigation, and Android edge-back handling. Journal backups included the Home photo selection. Added a privacy policy link in Settings and documented optional gallery access. [Closed-test notes](https://github.com/adiboioioi/days-together-portfolio/commit/c67751b) |
+| 17 Dec 2026 | Closed-test update, 0.1.1 (version code 5) | Added individual Home photo selection, pinning, and memory photo toggles. Improved TalkBack labels and exposed buttons for actions otherwise available by swipe. |
+| 19 Dec 2026 | Latest build, 0.1.2 (version code 6) | Refined the journal screens and made tab motion interruptible. Added Back to top in Timeline and Milestones, with an immediate jump when Android animations are off. Built and signed the bundle for closed testing and [refreshed the portfolio screenshots](https://github.com/adiboioioi/days-together-portfolio/commit/767f84a). |
 
 ## Engineering
 
