@@ -6,7 +6,7 @@
 
 ![Platform: Android 13+](https://img.shields.io/badge/Android-13%2B-287A55?style=for-the-badge&logo=android&logoColor=white)
 ![Language: Java 17](https://img.shields.io/badge/Java-17-A34B74?style=for-the-badge&logo=openjdk&logoColor=white)
-![Storage: On device](https://img.shields.io/badge/Storage-On%20Device-684C84?style=for-the-badge)
+![Storage: Local-first](https://img.shields.io/badge/Storage-Local--first-684C84?style=for-the-badge)
 ![Project: Portfolio](https://img.shields.io/badge/Project-Portfolio-424A5D?style=for-the-badge)
 
 [Walkthrough](#walkthrough) · [Release history](#release-history) · [Engineering](#engineering) · [Privacy policy](https://sites.google.com/view/days-together-privacy/home)
@@ -36,7 +36,7 @@ Screenshots show the current Android interface using fictional entries, dates, a
 - Save notes and photos by date, then find them through the calendar or by searching the timeline.
 - Pick a rotating set of Home photos or pin a favorite. Add dates and birthdays to see their countdowns.
 - Switch between English and Simplified Chinese.
-- Create and restore passphrase-protected backups.
+- Create and restore passphrase-protected backups. Development builds also test automatic encrypted backup to a connected Google Drive account.
 
 ## Release history
 
@@ -51,6 +51,7 @@ The timeline starts with the earliest build I could verify. The November dates c
 | 10 Dec 2026 | Google Play closed test, 0.1.1 (version code 4) | Added rotating Home photos, steadier month swipes, draggable tab navigation, and Android edge-back handling. Journal backups included the Home photo selection. Added a privacy policy link in Settings and documented optional gallery access. [Closed-test notes](https://github.com/adiboioioi/days-together-portfolio/commit/c67751b) |
 | 17 Dec 2026 | Closed-test update, 0.1.1 (version code 5) | Added individual Home photo selection, pinning, and memory photo toggles. Improved TalkBack labels and exposed buttons for actions otherwise available by swipe. |
 | 19 Dec 2026 | Latest build, 0.1.2 (version code 6) | Refined the journal screens and made tab motion interruptible. Added Back to top in Timeline and Milestones, with an immediate jump when Android animations are off. Built and signed the bundle for closed testing and [refreshed the portfolio screenshots](https://github.com/adiboioioi/days-together-portfolio/commit/767f84a). |
+| 21 Dec 2026 | Google Drive backup, development builds | Tested Google account connection, encrypted Drive backup and restore, and foreground transfers for large journals. Later test builds added incremental uploads, stable progress spacing, and a way to recheck a paused backup without replacing the local journal. |
 
 ## Engineering
 
@@ -59,4 +60,6 @@ The timeline starts with the earliest build I could verify. The November dates c
 - **Motion and accessibility.** The native tab bar carries release velocity into its spring. Visible tab buttons and Back to top keep key actions available without gestures.
 - **Backup encryption.** The app derives a key from the passphrase using PBKDF2-HMAC-SHA256 and encrypts backups with AES-GCM.
 
-[Read the three Java excerpts](engineering-notes.md).
+- **Optional Drive backup.** Development builds keep journals usable offline and upload encrypted backups to the app’s private folder in the user’s Drive. After the first backup, a note edit sends the updated journal index. New photos upload in batches.
+
+[Read the engineering notes and Java excerpts](engineering-notes.md).
