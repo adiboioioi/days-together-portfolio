@@ -4,16 +4,26 @@
 
 **A private Android journal for couples to save photos, notes, and the dates that matter.**
 
-![Platform: Android 13+](https://img.shields.io/badge/Android-13%2B-287A55?style=for-the-badge&logo=android&logoColor=white)
+![Platform: Android 11+](https://img.shields.io/badge/Android-11%2B-287A55?style=for-the-badge&logo=android&logoColor=white)
 ![Language: Java 17](https://img.shields.io/badge/Java-17-A34B74?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Storage: Local-first](https://img.shields.io/badge/Storage-Local--first-684C84?style=for-the-badge)
 ![Project: Portfolio](https://img.shields.io/badge/Project-Portfolio-424A5D?style=for-the-badge)
 
-[Walkthrough](#walkthrough) · [Release history](#release-history) · [Engineering](#engineering) · [Privacy policy](https://sites.google.com/view/days-together-privacy/home)
+[Current test build](#current-test-build) · [Walkthrough](#walkthrough) · [Release history](#release-history) · [Engineering](#engineering) · [Privacy policy](https://sites.google.com/view/days-together-privacy/home)
 
 </div>
 
 > **Source availability.** I keep the full Android source private to reduce the risk of unauthorized republication of the Google Play release. This portfolio includes selected Java excerpts for technical review.
+
+## Current test build
+
+[Download the final Android 11+ test APK](downloads/Days-Together-Android-11-Direct-Photo-Removal-Test.apk?raw=true)
+
+This build is **0.1.2 (version code 6)** and installs alongside the Google Play app. It includes direct photo removal from saved or restored memories, clearer backup stages, and a Drive confirmation checkmark. The progress bar and percentage disappear once Drive confirms a successful backup.
+
+Google Drive sign-in uses the Android OAuth registration for the test app. While the Google Cloud consent screen is in Testing, use a Google account listed as a test user.
+
+**APK SHA-256** `e3cf5c5fe9755a3e9095613eb7062810010114bcb377b350131078ed787c879e`
 
 ## Walkthrough
 
@@ -36,7 +46,7 @@ Screenshots show the current Android interface using fictional entries, dates, a
 - Save notes and photos by date, then find them through the calendar or by searching the timeline.
 - Pick a rotating set of Home photos or pin a favorite. Add dates and birthdays to see their countdowns.
 - Switch between English and Simplified Chinese.
-- Create and restore passphrase-protected backups. Development builds also test automatic encrypted backup to a connected Google Drive account.
+- Create and restore passphrase-protected backups. The current test build also supports automatic encrypted backup to a connected Google Drive account.
 
 ## Release history
 
@@ -50,8 +60,9 @@ The timeline starts with the earliest build I could verify. The November dates c
 | 10 Dec 2026 | Early Google Play bundle, version code 3 | Built and signed the earliest Google Play bundle preserved in my archive. |
 | 10 Dec 2026 | Google Play closed test, 0.1.1 (version code 4) | Added rotating Home photos, steadier month swipes, draggable tab navigation, and Android edge-back handling. Journal backups included the Home photo selection. Added a privacy policy link in Settings and documented optional gallery access. [Closed-test notes](https://github.com/adiboioioi/days-together-portfolio/commit/c67751b) |
 | 17 Dec 2026 | Closed-test update, 0.1.1 (version code 5) | Added individual Home photo selection, pinning, and memory photo toggles. Improved TalkBack labels and exposed buttons for actions otherwise available by swipe. |
-| 19 Dec 2026 | Latest build, 0.1.2 (version code 6) | Refined the journal screens and made tab motion interruptible. Added Back to top in Timeline and Milestones, with an immediate jump when Android animations are off. Built and signed the bundle for closed testing and [refreshed the portfolio screenshots](https://github.com/adiboioioi/days-together-portfolio/commit/767f84a). |
+| 19 Dec 2026 | Closed-test build, 0.1.2 (version code 6) | Refined the journal screens and made tab motion interruptible. Added Back to top in Timeline and Milestones, with an immediate jump when Android animations are off. Built and signed the bundle for closed testing and [refreshed the portfolio screenshots](https://github.com/adiboioioi/days-together-portfolio/commit/767f84a). |
 | 21 Dec 2026 | Google Drive backup, development builds | Tested Google account connection, encrypted Drive backup and restore, and foreground transfers for large journals. Later test builds added incremental uploads, stable progress spacing, and a way to recheck a paused backup without replacing the local journal. |
+| 21 Dec 2026 | Current Android 11+ test build, 0.1.2 (version code 6) | Added Android 11 compatibility, clearer backup stages and completion feedback, and direct photo removal from memories loaded from manual or Drive backups. |
 
 ## Engineering
 
