@@ -55,3 +55,15 @@ private static SecretKeySpec key(char[] password, byte[] salt) throws GeneralSec
     }
 }
 ```
+
+## Back up a journal to Google Drive
+
+Development builds offer optional Drive backup. Notes and photos save in app-private storage first. Android schedules a backup when a network is available. A running upload uses the snapshot it captured at the start, so later edits are picked up by a subsequent backup.
+
+The first incremental backup uploads photos in encrypted batches. Once Drive confirms those batches, the app publishes an encrypted index with the journal data and references to its photos. A note or caption edit updates the index. Adding photos uploads only the new photos and the updated index. Completed batches can be reused after an interrupted upload.
+
+Backups live in the app’s private Drive folder. Restore checks the encrypted index and downloads the photos it references. It asks before replacing an existing local journal. If the app cannot verify that Drive still has the expected backup, it pauses uploads and offers **Check Drive backup**. The earlier full backup format is supported for restore.
+
+Large backups run as Android foreground transfers. Settings shows one progress percentage across preparation and upload. The app reserves room for the status and progress so the buttons stay in place while the transfer runs. If Drive runs out of space, local saves continue and the last successful backup remains available.
+
+The Android unit tests cover Drive responses, quota failures, progress across batches, and restoring photos after their local filenames have changed. The connected backup and restore flow was also tried on an Android phone in a development build.
