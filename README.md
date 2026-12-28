@@ -17,13 +17,13 @@
 
 ## Current test build
 
-[Download the final Android 11+ test APK](downloads/Days-Together-Android-11-Direct-Photo-Removal-Test.apk?raw=true)
+[Download the latest Android 11+ test APK (v15)](downloads/Days-Together-Android-11-Test-v15.apk?raw=true)
 
-This build is **0.1.2 (version code 6)** and installs alongside the Google Play app. It includes direct photo removal from saved or restored memories, clearer backup stages, and a Drive confirmation checkmark. The progress bar and percentage disappear once Drive confirms a successful backup.
+This build is **0.1.2 (version code 15)** and installs alongside the Google Play app. It includes the redesigned Calendar shortcut bar, sharper Timeline photos, matte pulsing skeleton loaders, non-squishing shared photo transitions, fixed Timeline search reveal, floating Undo banner for photo removal, and staged Google Drive backup progress.
 
 Google Drive sign-in uses the Android OAuth registration for the test app. While the Google Cloud consent screen is in Testing, use a Google account listed as a test user.
 
-**APK SHA-256** `e3cf5c5fe9755a3e9095613eb7062810010114bcb377b350131078ed787c879e`
+**APK SHA-256** `6560fb79b817b89abfd9f0cbc80dbfbc39a112d7da2faee6fbb57a8ef2273d2d`
 
 ## Walkthrough
 
