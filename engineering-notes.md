@@ -67,3 +67,10 @@ Backups live in the app’s private Drive folder. Restore checks the encrypted i
 Large backups run as Android foreground transfers. Settings shows one progress percentage across preparation and upload. Status text describes preparation, transfer, and confirmation. When Drive confirms the backup, the cloud gains a checkmark and the progress indicator clears. The reserved space keeps the buttons in place. If Drive runs out of space, local saves continue and the last successful backup remains available.
 
 The Android unit tests cover Drive responses, quota failures, progress across batches, and restoring photos after their local filenames have changed. The memory editor uses the same direct photo removal action for original and restored entries. Save applies the removal to the day’s journal. The connected backup and restore flow was also tried on an Android phone in a development build.
+
+## Recent engineering updates (27–28 Dec 2026)
+
+- **Drafts and restore safety.** `JournalDraft` preserves editor state across reloads, while `JournalStore` and `DriveBackupWorker` verify backups and schedule follow-up Drive uploads after saves. The large legacy restore test runs opt-in via `-PjournalLargeBackupTests`.
+- **Search and image decoding.** Timeline caches normalized searchable text per entry. Photo previews switched from coarse `setTargetSampleSize` subsampling to exact `setTargetSize` scaling that covers card dimensions (`max(1080, widthPixels - dp(76))` × `dp(158)`) without upscaling past source resolution.
+- **Stable loading and Undo.** Photo slots keep fixed preview dimensions with a skeleton drawable (`photo_skeleton.xml`) while decoding. Removing photos in the memory editor pushes them onto an in-memory Undo stack (restored in reverse removal order until Save).
+- **Backup progress stages.** `DriveProgressBar` renders real encryption, upload, and index-confirmation progress with a subtle moving highlight inside the reported fill.
