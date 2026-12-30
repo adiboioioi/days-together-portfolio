@@ -4,12 +4,14 @@
 
 **A private Android journal for couples to save photos, notes, and the dates that matter.**
 
-![Platform: Android 11+](https://img.shields.io/badge/Android-11%2B-287A55?style=for-the-badge&logo=android&logoColor=white)
-![Language: Java 17](https://img.shields.io/badge/Java-17-A34B74?style=for-the-badge&logo=openjdk&logoColor=white)
-![Storage: Local-first](https://img.shields.io/badge/Storage-Local--first-684C84?style=for-the-badge)
-![Project: Portfolio](https://img.shields.io/badge/Project-Portfolio-424A5D?style=for-the-badge)
+[![Android 11+](https://img.shields.io/badge/Android-11%2B-0A6B5C?style=for-the-badge&logo=android&logoColor=white)](#current-test-build)
+![Java 17](https://img.shields.io/badge/Java-17-141A16?style=for-the-badge&logo=openjdk&logoColor=white)
+![Local-first](https://img.shields.io/badge/Storage-Local--first-0A6B5C?style=for-the-badge)
+![Portfolio](https://img.shields.io/badge/Project-Portfolio-24292F?style=for-the-badge&logo=github&logoColor=white)
 
-[Current test build](#current-test-build) · [Walkthrough](#walkthrough) · [Release history](#release-history) · [Engineering](#engineering) · [Privacy policy](https://sites.google.com/view/days-together-privacy/home)
+**[Current test build](#current-test-build)** · [Walkthrough](#walkthrough) · [Release history](#release-history) · [Engineering](#engineering) · [Privacy policy](https://sites.google.com/view/days-together-privacy/home)
+
+*Portfolio showcase with fictional entries, sample photos, and selected Java excerpts.*
 
 </div>
 
